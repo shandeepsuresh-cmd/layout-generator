@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layout generator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#fff;color:#1f1f1f;font-family:Inter,Arial,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 16px}
+h1{font-size:clamp(24px,4vw,36px);line-height:1.05;font-weight:600;margin:0 0 20px;width:100%;max-width:min(1000px,calc((100vh - 120px)*1200/700))}
+video{display:block;width:100%;max-width:min(1000px,calc((100vh - 120px)*1200/700));height:auto;background:#fff}
+</style>
+</head>
+<body>
+<h1>Layout generator</h1>
+<video src="video.mp4" poster="poster.jpg" autoplay muted loop playsinline disablepictureinpicture preload="auto"></video>
+<script>{const v=document.querySelector('video');const go=()=>v.play().catch(()=>{});go();document.addEventListener('click',go);}</script>
+</body>
+</html>
